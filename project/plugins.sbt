@@ -1,5 +1,5 @@
 addSbtPlugin(
-  "com.disneystreaming.smithy4s" % "smithy4s-sbt-codegen" % "0.19.13"
+  "com.disneystreaming.smithy4s" % "smithy4s-sbt-codegen" % "0.19.14"
 )
 addSbtPlugin("com.github.sbt" % "sbt-native-packager" % "1.13.0")
 addSbtPlugin("org.scala-js" % "sbt-scalajs" % "1.23.0")
